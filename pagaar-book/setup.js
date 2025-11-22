@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { isModuleNamespaceObject } = require('util/types');
 
 // We are already inside the 'pagaar-book' folder, so use current directory
 const root = '.';
@@ -318,3 +319,4 @@ Object.entries(files).forEach(([filepath, content]) => {
 });
 
 console.log('\\nSUCCESS! Code injected into Admin and Mobile folders.');
+
